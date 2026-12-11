@@ -1,0 +1,2 @@
+# The default value for players' FOV to be modified with when they sprint
+default-sprint-fov-modifier: 0.13

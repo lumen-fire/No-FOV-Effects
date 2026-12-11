@@ -1,0 +1,10 @@
+name: NoFOVEffects
+version: '1.0.0-beta'
+main: me.lumen.noFOVEffects.NoFOVEffects
+api-version: '1.21'
+authors: [ Lumen-Fire ]
+description: Prevent FOV effects for players server side
+dependencies:
+  server:
+    packetevents:
+      required: true
