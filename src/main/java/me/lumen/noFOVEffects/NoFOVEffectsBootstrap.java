@@ -20,17 +20,17 @@ public class NoFOVEffectsBootstrap implements PluginBootstrap {
 
     @Override
     public void bootstrap(@NotNull BootstrapContext context) {
-        @Subst("") PluginMeta meta = context.getPluginMeta();
-        context.getLifecycleManager().registerEventHandler(
-                RegistryEvents.DIALOG.compose(),
-                event -> event.registry().register(
-                        DialogKeys.create(Key.key(meta.namespace(), "sprint_configuration")),
-                        builder -> builder
-                                .base(DialogBase.builder(Component.text("Set Sprint FOV Modifier", NamedTextColor.LIGHT_PURPLE))
-                                        .inputs(List.of(DialogInput.numberRange("modifier", Component.text("FOV Modifier", NamedTextColor.LIGHT_PURPLE), 0.1f, 0.5f).build()))
-                                        .build()
-                                )
-                )
-        );
+//        @Subst("") PluginMeta meta = context.getPluginMeta();
+//        context.getLifecycleManager().registerEventHandler(
+//                RegistryEvents.DIALOG.compose(),
+//                event -> event.registry().register(
+//                        DialogKeys.create(Key.key(meta.namespace(), "sprint_configuration")),
+//                        builder -> builder
+//                                .base(DialogBase.builder(Component.text("Set Sprint FOV Modifier", NamedTextColor.LIGHT_PURPLE))
+//                                        .inputs(List.of(DialogInput.numberRange("modifier", Component.text("FOV Modifier", NamedTextColor.LIGHT_PURPLE), 0.1f, 0.5f).build()))
+//                                        .build()
+//                                )
+//                )
+//        );
     }
 }

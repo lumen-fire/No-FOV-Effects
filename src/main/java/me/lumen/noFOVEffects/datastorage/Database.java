@@ -86,6 +86,10 @@ public abstract class Database {
         });
     }
 
+    public final void unCacheSprintModifier(@NotNull Player player){
+        cache.remove(player.getUniqueId());
+    }
+
     public final float getSprintModifier(@NotNull Player player){
         UUID uuid = player.getUniqueId();
         //not using HashMap#getOrDefault so the default sprint modifier doesn't have to be read when not needed to

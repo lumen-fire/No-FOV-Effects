@@ -4,6 +4,7 @@ import com.github.retrooper.packetevents.event.PacketSendEvent;
 import com.github.retrooper.packetevents.protocol.packettype.PacketType;
 import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerPlayerAbilities;
 import me.lumen.noFOVEffects.NoFOVEffects;
+import me.lumen.noFOVEffects.datastorage.Database;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
 
@@ -18,7 +19,7 @@ public class PacketListener implements com.github.retrooper.packetevents.event.P
         Player player = event.getPlayer();
 
         if (player.isSprinting()) {
-            wrapper.setFOVModifier(NoFOVEffects.get().defaultSprintModifier());
+            wrapper.setFOVModifier(Database.get().getSprintModifier(player));
         } else {
             wrapper.setFOVModifier(NoFOVEffects.NO_FOV_MODIFIER);
         }

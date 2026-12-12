@@ -1,7 +1,7 @@
 name: NoFOVEffects
 version: '1.0.0-beta'
 main: me.lumen.noFOVEffects.NoFOVEffects
-bootstrapper: me.lumen.noFOVEffects.NoFovEffectsBootstrap
+bootstrapper: me.lumen.noFOVEffects.NoFOVEffectsBootstrap
 api-version: '1.21'
 authors: [ Lumen-Fire ]
 description: Prevent FOV effects for players server side
@@ -9,3 +9,10 @@ dependencies:
   server:
     packetevents:
       required: true
+permissions:
+  nofoveffects.reload:
+    description: Reload the plugin
+    default: op
+  nofoveffects.version:
+    description: Allows sending the plugin version
+    default: op

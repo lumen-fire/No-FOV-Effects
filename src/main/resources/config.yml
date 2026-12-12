@@ -9,3 +9,6 @@ database:
   url: localhost:3306/database
   username: root
   password: password
+messages:
+  reload: <green>Reloaded NoFOVEffects
+  version: <green>Running version <version> of NoFOVEffects
