@@ -1,2 +1,11 @@
 # The default value for players' FOV to be modified with when they sprint
 default-sprint-fov-modifier: 0.13
+database:
+  # Either SQLITE, MYSQL, MARIADB or POSTGRES
+  type: SQLITE
+
+  # Not used in SQLITE
+  # You must configure these if using POSTGRES, MYSQL, or MARIADB
+  url: localhost:3306/database
+  username: root
+  password: password
