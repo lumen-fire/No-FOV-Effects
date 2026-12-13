@@ -16,3 +16,6 @@ permissions:
   nofoveffects.version:
     description: Allows sending the plugin version
     default: op
+  nofoveffects.sprint-modifier:
+    description: Allows setting your sprint FOV modifier
+    default: true

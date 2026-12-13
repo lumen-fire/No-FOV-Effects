@@ -1,5 +1,5 @@
 # The default value for players' FOV to be modified with when they sprint
-default-sprint-fov-modifier: 0.13
+default-sprint-fov-modifier: 0.07
 database:
   # Either SQLITE, MYSQL, MARIADB or POSTGRES
   type: SQLITE
@@ -12,3 +12,4 @@ database:
 messages:
   reload: <green>Reloaded NoFOVEffects
   version: <green>Running version <version> of NoFOVEffects
+  sprint-modifier: <green>Set sprint FOV modifier to <modifier>

@@ -10,7 +10,8 @@ import java.util.function.Function;
 
 public enum Message {
     RELOAD("reload", "<green>Reloaded NoFOVEffects"),
-    VERSION(string -> TagResolver.builder().tag("version", Tag.selfClosingInserting(Component.text(string))), "version", "<green>Running version <version> of NoFOVEffects");
+    VERSION(string -> TagResolver.builder().tag("version", Tag.selfClosingInserting(Component.text(string))), "version", "<green>Running version <version> of NoFOVEffects"),
+    SPRINT_MODIFIER(string -> TagResolver.builder().tag("modifier", Tag.selfClosingInserting(Component.text(string))), "sprint-modifier", "<green>Set sprint FOV modifier to <modifier>");
 
 
     private final Function<String, TagResolver.Builder> replacer;

@@ -16,7 +16,7 @@ import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.NotNull;
 
 public final class NoFOVEffects extends JavaPlugin {
-    public static final float NO_FOV_MODIFIER = 0.1f;
+    public static final float NO_FOV_MODIFIER = 0f;
 
     private static NoFOVEffects instance;
 
@@ -31,6 +31,15 @@ public final class NoFOVEffects extends JavaPlugin {
         instance = this;
 
         saveDefaultConfig();
+
+        //ensure the database driver classes are properly loaded, as sometimes they are not
+        try {
+            Class.forName("org.postgresql.Driver");
+            Class.forName("org.mariadb.jdbc.Driver");
+            Class.forName("com.mysql.cj.jdbc.Driver");
+        } catch (ClassNotFoundException e) {
+            throw new RuntimeException(e);
+        }
 
         Database.get().createTable();
 
@@ -48,7 +57,7 @@ public final class NoFOVEffects extends JavaPlugin {
     }
 
     public float defaultSprintModifier(){
-        return (float) getConfig().getDouble("default-sprint-fov-modifier", 0.13);
+        return (float) getConfig().getDouble("default-sprint-fov-modifier", 0.07);
     }
 
     @Contract(" -> new")
