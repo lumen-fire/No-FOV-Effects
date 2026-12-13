@@ -1,5 +1,5 @@
 name: NoFOVEffects
-version: '1.0.0-beta'
+version: '1.0.0'
 main: me.lumen.noFOVEffects.NoFOVEffects
 bootstrapper: me.lumen.noFOVEffects.NoFOVEffectsBootstrap
 api-version: '1.21'
