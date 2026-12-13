@@ -9,6 +9,7 @@ import com.mojang.brigadier.tree.LiteralCommandNode;
 import io.papermc.paper.command.brigadier.CommandSourceStack;
 import io.papermc.paper.command.brigadier.Commands;
 import me.lumen.noFOVEffects.NoFOVEffects;
+import me.lumen.noFOVEffects.NoFOVEffectsBootstrap;
 import me.lumen.noFOVEffects.datastorage.Database;
 import me.lumen.noFOVEffects.messages.Message;
 import org.bukkit.entity.Player;
@@ -19,6 +20,11 @@ public class SprintModifierCommand {
 
     public static final LiteralCommandNode<CommandSourceStack> COMMAND = Commands.literal("sprint-modifier")
             .requires(source -> source.getSender().hasPermission("nofoveffects.sprint-modifier"))
+            .executes(context -> {
+                Player player = getPlayer(context.getSource());
+                NoFOVEffectsBootstrap.showDialog(player);
+                return Command.SINGLE_SUCCESS;
+            })
             .then(Commands.argument("fov-modifier", FloatArgumentType.floatArg(0.000001f, 0.1f))
                     .executes(context -> {
                         Player player = getPlayer(context.getSource());
