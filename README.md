@@ -3,6 +3,8 @@
 
 _Requires packetevents_
 
+[Modrinth](https://modrinth.com/plugin/no-fov-effects) | [Hangar](https://hangar.papermc.io/Lumen_Fire/No-FOV-Effects)
+
 Normally, giving players immense speed or slowness on your server makes their FOV warp into almost unplayability. 
 While players can turn off FOV effects client side, this makes it difficult to tell when they are sprinting.
 This plugin allows you to give players immense speed or slowness without client side effort, warping their FOV, or making it difficult to tell when you are sprinting.
